@@ -137,6 +137,19 @@ Here, "_1.3_" represents the weight we assign to "**ball of yarn**". A weight hi
 | :-----------: | :-----------: | :-----------: |:-----------: |:-----------: |
 |<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_cat_1.png" width=512/>|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_cat_2.png" width=512/>|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_cat_3.png" width=512/>|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_cat_4.png" width=512/>|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_cat_5.png" width=512/>|
 
+It's time to try it out!
+
+Test it yourself by adjusting these settings in the interface:
+* Enter the prompt with the desired weight: For example, you could try "_Persian cat playing with a ball of yarn:1.5_".
+* Remove the negative prompt: For this exercise, leave the negative prompt field empty.
+* Change the prompt method to "Long prompt weighted": This tells the system to use the weighting you've defined.
+* Click the "Generate" button: Sit back and watch as the AI creates an image based on your weighted prompt!
+
+![Lpw prompt](https://github.com/user-attachments/assets/8c2ed473-25af-4fc4-afee-8bbc73d4baac)
+
+Experiment with different weights and see how they affect the generated image. You'll be amazed at the level of control you can achieve!
+
+
 # Samplers
 **Not Quite What You Imagined?**
 
