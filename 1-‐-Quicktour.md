@@ -119,9 +119,9 @@ To make things simpler for you, we've combined these techniques under the umbrel
 
 By offering these diverse Prompt Methods, Eikon Diffusion empowers you to create more nuanced and complex images, pushing the boundaries of what's possible with AI-generated art.
 
-Now, let's see how methods 2 and 3 work:
+**Now, let's see how methods 2 and 3 work:**
 
-* **Long Prompt Weighting**
+### Long Prompt Weighting
 
 The **Prompt Weighting** method allows us to control the importance of different parts of our prompt. Think of it like highlighting or underlining words in a text to emphasize or de-emphasize them.
 
@@ -133,10 +133,9 @@ Here, "_1.3_" represents the weight we assign to "**ball of yarn**". A weight hi
 
 **Prompt weighting equivalents:**
 
-* ball of yarn == (ball of yarn:1.0) (no emphasis)
-* (ball of yarn) == (ball of yarn:1.1) (slightly emphasized)
-* ((ball of yarn)) == (ball of yarn:1.21) (more emphasized)
-* [ball of yarn] == (ball of yarn:0.91) (slightly de-emphasized)
+|**ball of yarn == (ball of yarn:1.0) (no emphasis)**|**(ball of yarn) == (ball of yarn:1.21) (slightly emphasized)**|**((ball of yarn)) == (ball of yarn:1.5) (more emphasized)**|**[ball of yarn] == (ball of yarn:0.91) (slightly de-emphasized)**|**(ball of yarn:0) (highly de-emphasized)**|
+| :-----------: | :-----------: | :-----------: |:-----------: |:-----------: |
+|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_cat_1.png" width=512/>|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_cat_2.png" width=512/>|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_cat_3.png" width=512/>|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_cat_4.png" width=512/>|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_cat_5.png" width=512/>|
 
 # Samplers
 **Not Quite What You Imagined?**
