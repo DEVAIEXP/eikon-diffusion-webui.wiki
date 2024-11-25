@@ -91,6 +91,53 @@ Eikon Diffusion's batch generation feature lets you easily create multiple varia
 * **Save Time:** Avoid repeatedly clicking the "Generate" button for each image.
 * **Analyze Results**: Easily compare and contrast different generated images side-by-side.
 
+# Prompt methods
+
+Let's say you want to create an image of a Persian cat playing with a ball of yarn. You describe it in a text: "_A Persian cat playing with a ball of yarn_".
+
+For a computer to understand this description and create the image, we need to translate your words into something it can understand. That's where the **tokenizer** and **text encoder** come in.
+
+* **Tokenizer:** Cutting the sentence into pieces:
+
+The tokenizer is like a word cutter. It takes your sentence "A Persian cat playing with a ball of yarn" and divides it into smaller pieces called tokens: ["A", "Persian", "cat", "playing", "with", "a", "ball", "of", "yarn"].
+
+* **Text Encoder:** Transforming words into numbers:
+
+Now, each token needs to be transformed into something the computer can understand: numbers! The text encoder does this. It associates each token with a numerical vector, which is like a mathematical representation of the word.
+
+Imagine that "cat" is represented by the vector [0.2, 0.8, 0.1], "Persian" by [0.9, 0.1, 0.6], and so on. These vectors capture the meaning of each word.
+
+**Stable Diffusion XL**, a powerful model for generating images, has a limit of **77 tokens per prompt**. This means your description can't be too long. Also, we can't emphasize or de-emphasize parts of the text, like "_ball of yarn_", to make the model give more or less importance to that concept.
+
+We know that the **77-token limit** and the inability to emphasize certain words can be frustrating. That's why Eikon Diffusion offers two powerful features to overcome these limitations: **Prompt weighting** and **Long prompts**.
+
+To make things simpler for you, we've combined these techniques under the umbrella term "**Prompt Methods**". When generating an image, you'll simply choose the embedding generation method that best suits your needs. Here are your options:
+
+* **Normal:** This is the standard Stable Diffusion XL method. It doesn't allow for text weighting and is limited to 77 tokens.
+* **Long Prompt Weighting:** This method, originally developed by [Andrew Zhu](https://github.com/xhinker/sd_embed?tab=readme-ov-file) and implemented in Eikon Diffusion, allows you to assign weights to different parts of your text, emphasizing or de-emphasizing specific concepts. It also removes the 77-token limit, giving you more freedom to craft detailed descriptions.
+* **Compel:** This is another text prompt weighting and combining [library](https://github.com/damian0815/compel?tab=readme-ov-file) that offers similar functionality to Long Prompt Weighting. It uses a different and potentially simpler syntax for weighting, and may produce slightly different results due to its unique implementation.
+
+By offering these diverse Prompt Methods, Eikon Diffusion empowers you to create more nuanced and complex images, pushing the boundaries of what's possible with AI-generated art.
+
+Now, let's see how methods 2 and 3 work:
+
+* **Long Prompt Weighting**
+
+The **Prompt Weighting** method allows us to control the importance of different parts of our prompt. Think of it like highlighting or underlining words in a text to emphasize or de-emphasize them.
+
+* **To emphasize parts of the prompt, we use parentheses:** (ball of yarn)
+* **To de-emphasize parts of the prompt, we use square brackets:** [ball of yarn]
+* **To emphasize by defining a specific weight, we use the following format:** (ball of yarn:1.3)
+
+Here, "_1.3_" represents the weight we assign to "**ball of yarn**". A weight higher than _1.0_ emphasizes the term, while a weight lower than _1.0_ de-emphasizes it.
+
+**Prompt weighting equivalents:**
+
+* ball of yarn == (ball of yarn:1.0) (no emphasis)
+* (ball of yarn) == (ball of yarn:1.1) (slightly emphasized)
+* ((ball of yarn)) == (ball of yarn:1.21) (more emphasized)
+* [ball of yarn] == (ball of yarn:0.91) (slightly de-emphasized)
+
 # Samplers
 **Not Quite What You Imagined?**
 
