@@ -396,6 +396,32 @@ Let's use the same example before with the same settings, but changing only the 
 | :-----------: | :-----------: |
 |<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_long_prompt_2.png" width=512/>|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/compel_long_prompt_1.png" width=512/>|
 
+# CLIP skip
+
+You'll notice a setting called "CLIP Skip" in Eikon Diffusion. This setting plays a crucial role in how deeply the AI model understands your text prompt.
+
+**What is CLIP?**
+
+Think of CLIP as a brilliant translator. It takes your words and transforms them into a language that Stable Diffusion can comprehend.
+
+How CLIP Skip Works:
+
+CLIP is like a multi-layered cake, with each layer refining its understanding of your prompt.
+
+Larger CLIP Skip: Imagine stopping the translator after a few layers. This might lead to a more abstract or unexpected interpretation of your prompt.
+
+Smaller CLIP Skip: Allowing CLIP to process your prompt through more layers results in a more precise and detailed understanding.
+
+Does CLIP Skip Matter for SDXL Model?
+
+SDXL, the latest generation of Stable Diffusion models, is trained using a specific CLIP layer. This means that changing the CLIP Skip setting won't affect the output of SDXL models.
+
+Why Keep CLIP Skip in Eikon Diffusion?
+
+Even though CLIP Skip doesn't impact SDXL, we've kept this feature in Eikon Diffusion because some users have reported interesting variations in image generation when using different CLIP Skip values with certain Stable Diffusion models.
+
+Feel free to experiment and see how different CLIP Skip values influence your image generation!
+
 # Fine-Tuning Your Vision
 
 Now that you understand how Eikon Diffusion harnesses the power of SDXL to bring your ideas to life, let's explore how to fine-tune the image generation process.
