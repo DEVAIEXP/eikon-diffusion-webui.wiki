@@ -9,11 +9,11 @@ Make sure you've already set up Eikon Diffusion by following the step-by-step gu
 **Let's Get Started!**
 
 1. **Launch Eikon Diffusion:** Find the shortcut on your desktop and double-click to open the application.
-1. **Open the Interface:** Open your web browser and navigate to the address provided in the application.
+2. **Open the Interface:** Open your web browser and navigate to the address provided in the application.
 
 ![Quick tour prompt](https://github.com/user-attachments/assets/d2ab5397-b022-4fba-91ea-1eb83855c5ef)
 
-**3. Time to Get Creative!**
+3. **Time to Get Creative!**
    * Look for the "**Prompt**" text box in the interface. This is where you'll tell Eikon Diffusion what to create.
    * Type in: "_Picasso style, a squirrel_"
    * Keep the "**Negative prompt**" field at the default value.
@@ -90,64 +90,6 @@ Eikon Diffusion's batch generation feature lets you easily create multiple varia
 * **Explore Variations:** Generate multiple versions of an image with slight differences in composition, style, or details.
 * **Save Time:** Avoid repeatedly clicking the "Generate" button for each image.
 * **Analyze Results**: Easily compare and contrast different generated images side-by-side.
-
-# Prompt methods
-
-Let's say you want to create an image of a Persian cat playing with a ball of yarn. You describe it in a text: "_A Persian cat playing with a ball of yarn_".
-
-For a computer to understand this description and create the image, we need to translate your words into something it can understand. That's where the **tokenizer** and **text encoder** come in.
-
-* **Tokenizer:** Cutting the sentence into pieces:
-
-The tokenizer is like a word cutter. It takes your sentence "A Persian cat playing with a ball of yarn" and divides it into smaller pieces called tokens: ["A", "Persian", "cat", "playing", "with", "a", "ball", "of", "yarn"].
-
-* **Text Encoder:** Transforming words into numbers:
-
-Now, each token needs to be transformed into something the computer can understand: numbers! The text encoder does this. It associates each token with a numerical vector, which is like a mathematical representation of the word.
-
-Imagine that "cat" is represented by the vector [0.2, 0.8, 0.1], "Persian" by [0.9, 0.1, 0.6], and so on. These vectors capture the meaning of each word.
-
-**Stable Diffusion XL**, a powerful model for generating images, has a limit of **77 tokens per prompt**. This means your description can't be too long. Also, we can't emphasize or de-emphasize parts of the text, like "_ball of yarn_", to make the model give more or less importance to that concept.
-
-We know that the **77-token limit** and the inability to emphasize certain words can be frustrating. That's why Eikon Diffusion offers two powerful features to overcome these limitations: **Prompt weighting** and **Long prompts**.
-
-To make things simpler for you, we've combined these techniques under the umbrella term "**Prompt Methods**". When generating an image, you'll simply choose the embedding generation method that best suits your needs. Here are your options:
-
-* **Normal:** This is the standard Stable Diffusion XL method. It doesn't allow for text weighting and is limited to 77 tokens.
-* **Long Prompt Weighting:** This method, originally developed by [Andrew Zhu](https://github.com/xhinker/sd_embed?tab=readme-ov-file) and implemented in Eikon Diffusion, allows you to assign weights to different parts of your text, emphasizing or de-emphasizing specific concepts. It also removes the 77-token limit, giving you more freedom to craft detailed descriptions.
-* **Compel:** This is another text prompt weighting and combining [library](https://github.com/damian0815/compel?tab=readme-ov-file) that offers similar functionality to Long Prompt Weighting. It uses a different and potentially simpler syntax for weighting, and may produce slightly different results due to its unique implementation.
-
-By offering these diverse Prompt Methods, Eikon Diffusion empowers you to create more nuanced and complex images, pushing the boundaries of what's possible with AI-generated art.
-
-**Now, let's see how methods 2 and 3 work:**
-
-### Long Prompt Weighting
-
-The **Prompt Weighting** method allows us to control the importance of different parts of our prompt. Think of it like highlighting or underlining words in a text to emphasize or de-emphasize them.
-
-* **To emphasize parts of the prompt, we use parentheses:** (ball of yarn)
-* **To de-emphasize parts of the prompt, we use square brackets:** [ball of yarn]
-* **To emphasize by defining a specific weight, we use the following format:** (ball of yarn:1.3)
-
-Here, "_1.3_" represents the weight we assign to "**ball of yarn**". A weight higher than _1.0_ emphasizes the term, while a weight lower than _1.0_ de-emphasizes it.
-
-**Prompt weighting equivalents:**
-
-|**ball of yarn == (ball of yarn:1.0) (no emphasis)**|**(ball of yarn) == (ball of yarn:1.21) (slightly emphasized)**|**((ball of yarn)) == (ball of yarn:1.5) (more emphasized)**|**[ball of yarn] == (ball of yarn:0.91) (slightly de-emphasized)**|**(ball of yarn:0) (highly de-emphasized)**|
-| :-----------: | :-----------: | :-----------: |:-----------: |:-----------: |
-|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_cat_1.png" width=512/>|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_cat_2.png" width=512/>|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_cat_3.png" width=512/>|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_cat_4.png" width=512/>|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_cat_5.png" width=512/>|
-
-It's time to try it out!
-
-Test it yourself by adjusting these settings in the interface:
-* Enter the prompt with the desired weight: For example, you could try "_Persian cat playing with a ball of yarn:1.5_".
-* Remove the negative prompt: For this exercise, leave the negative prompt field empty.
-* Change the prompt method to "Long prompt weighted": This tells the system to use the weighting you've defined.
-* Click the "Generate" button: Sit back and watch as the AI creates an image based on your weighted prompt!
-
-![Lpw prompt](https://github.com/user-attachments/assets/8c2ed473-25af-4fc4-afee-8bbc73d4baac)
-
-Experiment with different weights and see how they affect the generated image. You'll be amazed at the level of control you can achieve!
 
 
 # Samplers
@@ -258,6 +200,87 @@ Remember that adorable squirrel we generated earlier? Let's give it a high-resol
 | [Download](https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/squirrel_1024.png) | [Download](https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/squirrel_4k.png)
 
 Take a close look at both images. Notice how the upscaling might affect the boldness of the lines, the definition of the geometric shapes, and the overall impact of the composition. SAFMN++ is designed to intelligently enhance details, so see if you can spot subtle improvements in the clarity and expression of our Picasso squirrel!
+# Prompt methods
+
+Let's say you want to create an image of a Persian cat playing with a ball of yarn. You describe it in a text: 
+> "_A Persian cat playing with a ball of yarn_".
+
+For a computer to understand this description and create the image, we need to translate your words into something it can understand. That's where the **tokenizer** and **text encoder** come in.
+
+* **Tokenizer:** Cutting the sentence into pieces:
+
+The tokenizer is like a word cutter. It takes your sentence "A Persian cat playing with a ball of yarn" and divides it into smaller pieces called tokens: ["A", "Persian", "cat", "playing", "with", "a", "ball", "of", "yarn"].
+
+* **Text Encoder:** Transforming words into numbers:
+
+Now, each token needs to be transformed into something the computer can understand: numbers! The text encoder does this. It associates each token with a numerical vector, which is like a mathematical representation of the word.
+
+Imagine that "cat" is represented by the vector [0.2, 0.8, 0.1], "Persian" by [0.9, 0.1, 0.6], and so on. These vectors capture the meaning of each word.
+
+**Stable Diffusion XL**, a powerful model for generating images, has a limit of **77 tokens per prompt**. This means your description can't be too long. Also, we can't emphasize or de-emphasize parts of the text, like "_ball of yarn_", to make the model give more or less importance to that concept.
+
+We know that the **77-token limit** and the inability to emphasize certain words can be frustrating. That's why Eikon Diffusion offers two powerful features to overcome these limitations: **Prompt weighting** and **Long prompts**.
+
+To make things simpler for you, we've combined these techniques under the umbrella term "**Prompt Methods**". When generating an image, you'll simply choose the embedding generation method that best suits your needs. Here are your options:
+
+* **Normal:** This is the standard Stable Diffusion XL method. It doesn't allow for text weighting and is limited to 77 tokens.
+* **Long Prompt Weighting:** This method, originally developed by [Andrew Zhu](https://github.com/xhinker/sd_embed?tab=readme-ov-file) and implemented in Eikon Diffusion, allows you to assign weights to different parts of your text, emphasizing or de-emphasizing specific concepts. It also removes the 77-token limit, giving you more freedom to craft detailed descriptions.
+* **Compel:** This is another text prompt weighting and combining [library](https://github.com/damian0815/compel?tab=readme-ov-file) that offers similar functionality to Long Prompt Weighting. It uses a different and potentially simpler syntax for weighting, and may produce slightly different results due to its unique implementation.
+
+By offering these diverse Prompt Methods, Eikon Diffusion empowers you to create more nuanced and complex images, pushing the boundaries of what's possible with AI-generated art.
+
+**Now, let's see how methods 2 and 3 work:**
+
+### Long Prompt Weighted
+
+The **Prompt Weighting** method allows us to control the importance of different parts of our prompt. Think of it like highlighting or underlining words in a text to emphasize or de-emphasize them.
+
+* **To emphasize parts of the prompt, we use parentheses:** (ball of yarn)
+* **To de-emphasize parts of the prompt, we use square brackets:** [ball of yarn]
+* **To emphasize by defining a specific weight, we use the following format:** (ball of yarn:1.3)
+
+Here, "_1.3_" represents the weight we assign to "**ball of yarn**". A weight higher than _1.0_ emphasizes the term, while a weight lower than _1.0_ de-emphasizes it.
+
+**Prompt weighting equivalents:**
+
+|**ball of yarn == (ball of yarn:1.0) (no emphasis)**|**(ball of yarn) == (ball of yarn:1.21) (slightly emphasized)**|**((ball of yarn)) == (ball of yarn:1.5) (more emphasized)**|**[ball of yarn] == (ball of yarn:0.91) (slightly de-emphasized)**|**(ball of yarn:0) (highly de-emphasized)**|
+| :-----------: | :-----------: | :-----------: |:-----------: |:-----------: |
+|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_cat_1.png" width=512/>|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_cat_2.png" width=512/>|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_cat_3.png" width=512/>|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_cat_4.png" width=512/>|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_cat_5.png" width=512/>|
+
+It's time to try it out!
+
+Test it yourself by adjusting these settings in the interface:
+* Enter the "**Prompt**" with the desired weight: For example, you could try "_Persian cat playing with a ball of yarn:1.5_".
+* Remove the "**Negative prompt**": For this exercise, leave the negative prompt field empty.
+* Change the "**Prompt method**" value to "_Long prompt weighted_": This tells the system to use the weighting you've defined.
+* Click the "**Generate**" button: Now, watch as the AI creates an image based on your weighted prompt!
+
+![Lpw prompt](https://github.com/user-attachments/assets/68bad92c-6815-4cfd-b6ab-7762beab4024)
+
+Experiment with different weights and see how they affect the generated image. You'll be amazed at the level of control you can achieve!
+
+***
+Now that you've seen how to use it, let's see how it performs with a longer prompt.
+
+Let's use an example provided by Andrew Zhu and compare the results of the long prompt applied in the normal method and in the Long Prompt Weighted method. This will help us understand the benefits of using Long Prompt Weighting for more complex prompts.
+
+* Put these prompts in the "**Prompt**" and "**Negative prompt**" field:
+
+****Prompt:****
+> _A whimsical and creative image depicting a hybrid creature that is a mix of a waffle and a hippopotamus. This imaginative creature features the distinctive, bulky body of a hippo, but with a texture and appearance resembling a golden-brown, crispy waffle.  The creature might have elements like waffle squares across its skin and a syrup-like sheen. It's set in a surreal environment that playfully combines a natural water habitat of a hippo with elements of a breakfast table setting, possibly including oversized utensils or plates in the background. The image should evoke a sense of playful absurdity and culinary fantasy_.
+
+**Negative prompt:**
+> _skin spots, acnes, skin blemishes, age spot, (ugly:1.2), (duplicate:1.2), (morbid:1.21), (mutilated:1.2), (tranny:1.2), mutated hands, (poorly drawn hands:1.5), blurry, (bad anatomy:1.2), (bad proportions:1.3), extra limbs, (disfigured:1.2), (missing arms:1.2), (extra legs:1.2), (fused fingers:1.5), (too many fingers:1.5), (unclear eyes:1.2), lowers, missing fingers, extra digit, bad hands, (extra arms and legs), (worst quality:2), (low quality:2), (normal quality:2), lowres, ((monochrome)), ((grayscale))_
+
+* Use this "**Seed**" number: _1679219438_.
+* Make sure the "**Randomize Seed**" option is unchecked.
+* Keep sampler in "_DPM++ 2M Karras_".
+
+|**Normal Method**|**Long Prompt Weighted Method**|
+| :-----------: | :-----------: |
+|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_long_prompt_2.png" width=512/>|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_long_prompt_1.png" width=512/>|
+
+By comparing the results generated by both methods, we can see how Long Prompt Weighting allows for finer control over the image generation process, especially when dealing with longer and more detailed prompts.
 
 # Fine-Tuning Your Vision
 
