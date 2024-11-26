@@ -392,7 +392,7 @@ Let's use the same example before with the same settings, but changing only the 
 
 ![Compel long prompt](https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/quick_tour_19_compel_long_prompt_1.png)
 
-|**Normal Method**|**Long Prompt Weighted Method**|
+|**Normal Method**|**Compel Method**|
 | :-----------: | :-----------: |
 |<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_long_prompt_2.png" width=512/>|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/compel_long_prompt_1.png" width=512/>|
 
