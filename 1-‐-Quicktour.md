@@ -272,9 +272,13 @@ Let's use an example provided by Andrew Zhu and compare the results of the long 
 **Negative prompt:**
 > _skin spots, acnes, skin blemishes, age spot, (ugly:1.2), (duplicate:1.2), (morbid:1.21), (mutilated:1.2), (tranny:1.2), mutated hands, (poorly drawn hands:1.5), blurry, (bad anatomy:1.2), (bad proportions:1.3), extra limbs, (disfigured:1.2), (missing arms:1.2), (extra legs:1.2), (fused fingers:1.5), (too many fingers:1.5), (unclear eyes:1.2), lowers, missing fingers, extra digit, bad hands, (extra arms and legs), (worst quality:2), (low quality:2), (normal quality:2), lowres, ((monochrome)), ((grayscale))_
 
+* Change the "**Prompt method**" value to "_Long prompt weighted_".
 * Use this "**Seed**" number: _1679219438_.
 * Make sure the "**Randomize Seed**" option is unchecked.
 * Keep sampler in "_DPM++ 2M Karras_".
+* Click the "**Generate**" button.
+
+![Long prompt](https://github.com/user-attachments/assets/6c79ee16-c55c-46cd-b87c-ad808bfd6707)
 
 |**Normal Method**|**Long Prompt Weighted Method**|
 | :-----------: | :-----------: |
@@ -343,13 +347,17 @@ Compel uses a simple scaling system:
 * **-:** corresponds to a weight of 0.9 (a slight decrease in attention)
 * **--:** corresponds to 0.9 squared (0.81, a stronger decrease)
 
+***
+
 Now let's see how **Compel** performs in practice!
 
 Test it yourself by adjusting these settings in the interface:
-* Enter the "**Prompt**" with the desired weight: For example, you could try "_Persian cat playing with a ball of yarn++".
+* Enter the "**Prompt**" with the desired weight: For example, you could try "_Persian cat playing with a (ball of yarn)++_".
 * Remove the "**Negative prompt**": For this exercise, leave the negative prompt field empty.
 * Change the "**Prompt method**" value to "_Long prompt weighted_": This tells the system to use the weighting you've defined.
 * Click the "**Generate**" button: Now, watch as the AI creates an image based on your weighted prompt!
+
+![Compel prompt](https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/quick_tour_19_compel_prompt.PNG)
 
 |**ball of yarn+ (emphasizes "yarn")**|**(ball of yarn)+ (emphasizes "ball of yarn")**|**(ball of yarn)++ (strongly emphasizes "ball of yarn")**|**(ball of yarn)-- (de-emphasizes "ball of yarn")**|**(ball of yarn)0.1 (strongly de-emphasizes "ball of yarn")**|
 | :-----------: | :-----------: | :-----------: |:-----------: |:-----------: |
@@ -357,11 +365,36 @@ Test it yourself by adjusting these settings in the interface:
 
 **Experiment and Explore!**
 
-Feel free to experiment with different combinations of + and - symbols in your prompts. The beauty of **Compel **lies in its flexibility and the ability to fine-tune your creative vision.
+Feel free to experiment with different combinations of + and - symbols in your prompts. The beauty of **Compel** lies in its flexibility and the ability to fine-tune your creative vision.
 
 **Remember:**
 
 Compel offers a different flavor of prompt weighting compared to Long Prompt Weighted. Try both methods and see which one resonates best with your workflow and artistic goals.
+
+***
+Now that you've seen how to use it, let's see how Compel performs with a longer prompt.
+
+Let's use the same example before with the same settings, but changing only the negative prompt.
+
+* Put these prompts in the "**Prompt**" and "**Negative prompt**" field:
+
+****Prompt:****
+> _A whimsical and creative image depicting a hybrid creature that is a mix of a waffle and a hippopotamus. This imaginative creature features the distinctive, bulky body of a hippo, but with a texture and appearance resembling a golden-brown, crispy waffle.  The creature might have elements like waffle squares across its skin and a syrup-like sheen. It's set in a surreal environment that playfully combines a natural water habitat of a hippo with elements of a breakfast table setting, possibly including oversized utensils or plates in the background. The image should evoke a sense of playful absurdity and culinary fantasy_.
+
+**Negative prompt:**
+> _skin spots, acnes, skin blemishes, age spot, (ugly)1.2, (duplicate)1.2, (morbid)1.21, (mutilated)1.2, (tranny)1.2, mutated hands, (poorly drawn hands)1.5, blurry, (bad anatomy)1.2, (bad proportions)1.3, extra limbs, (disfigured)1.2, (missing arms)1.2, (extra legs)1.2, (fused fingers)1.5, (too many fingers)1.5, (unclear eyes)1.2, lowers, bad hands, missing fingers, extra digit, (extra arms and legs), (worst quality)2, (low quality)2, (normal quality)2, lowres, ((monochrome)), ((grayscale))_
+
+* Change the "**Prompt method**" value to "_Compel_".
+* Use this "**Seed**" number: _1679219438_.
+* Make sure the "**Randomize Seed**" option is unchecked.
+* Keep sampler in "_DPM++ 2M Karras_".
+* Click the "**Generate**" button.
+
+![Compel long prompt](https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/quick_tour_19_compel_long_prompt_1.png)
+
+|**Normal Method**|**Long Prompt Weighted Method**|
+| :-----------: | :-----------: |
+|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/lpw_long_prompt_2.png" width=512/>|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/compel_long_prompt_1.png" width=512/>|
 
 # Fine-Tuning Your Vision
 
