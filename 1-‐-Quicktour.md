@@ -262,7 +262,7 @@ Experiment with different weights and see how they affect the generated image. Y
 ***
 Now that you've seen how to use it, let's see how it performs with a longer prompt.
 
-Let's use an example provided by Andrew Zhu and compare the results of the long prompt applied in the normal method and in the Long Prompt Weighted method. This will help us understand the benefits of using Long Prompt Weighting for more complex prompts.
+Let's use an example provided by [Andrew Zhu](https://github.com/xhinker/sd_embed?tab=readme-ov-file) and compare the results of the long prompt applied in the normal method and in the Long Prompt Weighted method. This will help us understand the benefits of using Long Prompt Weighting for more complex prompts.
 
 * Put these prompts in the "**Prompt**" and "**Negative prompt**" field:
 
