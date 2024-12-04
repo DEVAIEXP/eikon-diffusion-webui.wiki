@@ -31,11 +31,11 @@ Just below the generated image, in the "**Image Info**" section, you'll see a li
 
 If you're not sure how to write the perfect prompt for your desired image style, don't worry! Eikon Diffusion has a handy list of predefined styles to get you started.
 
-![Prompt Style](https://github.com/user-attachments/assets/35a4120c-1edd-4740-8b50-fbfe02ee0e7c)
+![Prompt Style](https://github.com/user-attachments/assets/74fb4554-7788-45ca-8a50-61fea39d5166)
 
 * Look for the "**Prompt**" text box in the interface. This is where you'll tell Eikon Diffusion what to create.
 * Type in: "_a squirrel_"
-* Select in Style: "Picasso"
+* Select in **Style**: "Picasso"
 * Click the "**Generate**" button.
 
 That's it! Eikon Diffusion will now use its powerful AI to interpret your prompt and generate a unique image inspired by Picasso's style, featuring a charming squirrel.
@@ -114,12 +114,12 @@ Want to learn more about each Sampler? Check out this link for detailed informat
 
 Let's see how the "**DPM++ 2M Karras**" Sampler performs with our original prompt.
 
-* Keep It Consistent: To make a fair comparison, we need to use the same starting point for both images. You can either:
-  * Reload Parameters: Click the button to reload the parameters from the last generated image.
-  * Manually Enter the Seed: In the interface, uncheck the "**Randomize seed**" option and in the "**Seed**" field, enter the seed number you see listed in the "**Image Info**" section of the previous image.
+* **Keep It Consistent**: To make a fair comparison, we need to use the same starting point for both images. You can either:
+  * **Reload Parameters**: Click the button to reload the parameters from the last generated image.
+  * **Manually Enter the Seed**: In the interface, uncheck the "**Randomize seed**" option and in the "**Seed**" field, enter the seed number you see listed in the "**Image Info**" section of the previous image.
 * In the interface, select "**DPM++ 2M Karras**" from the Sampler dropdown menu.
 
-![Select sampler](https://github.com/user-attachments/assets/5d538fe4-22f5-4381-a027-b84690abcc58)
+![Select sampler](https://github.com/user-attachments/assets/40d42e23-0b23-46aa-aebf-5099ab47ac7d)
 
 Now, generate a new image and observe the differences!
 
@@ -139,10 +139,10 @@ Now, generate a new image and observe the differences!
 Eikon Diffusion gives you flexibility in choosing the perfect resolution for your image.
 
 **Pixel Perfect:** Want complete control? Select the "**Pixel**" option and use the "**Width**" and "**Height**" selectors to enter your desired dimensions in pixels.
-![Pixel](https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/quick_tour_5_image_resolution_pixel.png)
+![Pixel](https://github.com/user-attachments/assets/bb151a10-8b7a-441f-b764-63c46c6d56a7)
 
 **Aspect Ratio Magic:** Prefer a specific look and feel? Selete the "**Aspect ratio**" option and choose from our handy list of aspect ratio templates! Each template is pre-set to common image proportions, making it easy to get the right look.
-![Aspect ratio](https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/quick_tour_5_image_resolution_aspect_ratio.png)
+![Aspect ratio](https://github.com/user-attachments/assets/ae1fdf8c-1167-4d79-9847-abbd3725931b)
 
 **Aspect Ratio Templates:**
 
@@ -277,7 +277,7 @@ Let's use an example provided by [Andrew Zhu](https://github.com/xhinker/sd_embe
 * Keep sampler in "_DPM++ 2M Karras_".
 * Click the "**Generate**" button.
 
-![Long prompt](https://github.com/user-attachments/assets/6c79ee16-c55c-46cd-b87c-ad808bfd6707)
+![Long prompt](https://github.com/user-attachments/assets/ef9eea8b-9b91-4fe3-a21a-ba4e60598ac7)
 
 |**Normal Method**|**Long Prompt Weighted Method**|
 | :-----------: | :-----------: |
@@ -389,7 +389,7 @@ Let's use the same example before with the same settings, but changing only the 
 * Keep sampler in "_DPM++ 2M Karras_".
 * Click the "**Generate**" button.
 
-![Compel long prompt](https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/quick_tour_19_compel_long_prompt_1.png)
+![Compel long prompt](https://github.com/user-attachments/assets/ef46974c-6548-4513-8369-379e398e5d2d)
 
 |**Normal Method**|**Compel Method**|
 | :-----------: | :-----------: |
@@ -459,7 +459,7 @@ Now, let's explore how different guidance scales shape our new image!
 * Our **Guidance scale** is already set to the default value of _7_, which is a good starting point.
 * Click the "**Generate**" button and watch as was generated!
 
-![CFG Guidance](https://github.com/user-attachments/assets/47e27673-9f2e-44fa-b0c0-217e5107c150)
+![CFG Guidance](https://github.com/user-attachments/assets/2c846739-acd1-41b0-9696-fbe350db9d92)
 
 |**Generated image - Guidance Scale 7.0**|
 | :-----------: |
