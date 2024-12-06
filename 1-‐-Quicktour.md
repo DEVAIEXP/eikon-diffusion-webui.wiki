@@ -418,9 +418,27 @@ SDXL, the latest generation of Stable Diffusion models, is trained using a speci
 
 While CLIP skip doesn't affect SDXL models, we've kept this feature in _Eikon Diffusion_ because some users have reported interesting variations in image generation when using different CLIP skip values with certain Stable Diffusion models.
 
-Feel free to experiment and see how different CLIP skip values influence your image generation!
-
 **Note:** CLIP skip's effect varies depending on the _Prompt Method_ used.
+
+**Let's illustrate this with a practical example.**
+
+* Look for the "**Prompt**" text box in the interface. This is where you'll tell Eikon Diffusion what to create.
+* Type in: "_Picasso style, a squirrel_"
+* Select in **Prompt method**: "_Normal_"
+* In the **CLIP skip** field, enter: _0_, 
+* Select in **Sampler**: "DPM++ 2M Karras"
+* In the **Seed** field, enter: "_1176128203_"
+* Make sure the "**Randomize Seed**" option is unchecked.
+* Click the "**Generate**" button.
+
+![image](https://github.com/user-attachments/assets/9a3e7d46-e39a-4b65-998a-39fb84705f63)
+
+**Comparison between different CLIP skip values**
+|**value = 0 (disabled)**|**value = 1**|**value = 2**|**value = 3**|
+| :-----------: | :-----------: | :-----------: | :-----------: |
+|<img src="https://github.com/user-attachments/assets/669a807f-cafc-4093-94f4-3eb4cae4e0bc" width=512/>|<img src="https://github.com/user-attachments/assets/ae583882-4070-41a0-88b3-80d7ece0726f" width=512/>|<img src="https://github.com/user-attachments/assets/cfc95cae-5dde-4942-a8f5-9b995f1a6edf" width=512/>|<img src="https://github.com/user-attachments/assets/c29da108-77fb-4a02-a5c5-512959085a0e" width=512/>|
+
+Feel free to experiment and see how different **CLIP skip** values influence your image generation!
 
 # Fine-Tuning Your Vision
 
