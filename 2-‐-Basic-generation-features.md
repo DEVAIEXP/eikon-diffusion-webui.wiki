@@ -53,3 +53,46 @@ The Refiner works great on the base SDXL model, but on very fine-tuned models, i
 * **Smoother Results:** Refinement helps to smooth out any remaining noise or artifacts, resulting in more polished and visually appealing images.
 
 By leveraging the power of the Refiner, Eikon Diffusion empowers you to create stunningly realistic and high-quality images with ease.
+
+# VAE
+
+The VAE (Variational Autoencoder) plays a vital role in Stable Diffusion's image generation process.
+
+Think of the VAE as a translator between the world of images and a latent space, which is a compressed mathematical representation of images.
+
+**Here's how it works**
+
+* **Encoding**: The VAE analyzes an image and converts it into a vector of numbers in the latent space. This vector acts like a "signature" of the image, capturing its essential characteristics.
+* **Generation**: During image generation, the diffusion model (like SDXL) starts with a random vector in the latent space and iteratively refines it until it resembles the "signature" of a real image.
+* **Decoding**: Finally, the VAE decodes the vector in the latent space, transforming it back into a visible image.
+
+**Impact of the VAE on Image Quality**
+
+* **Realism**: A well-trained VAE helps generate more realistic and coherent images by efficiently learning to represent the essential features of images.
+* **Variety**: The VAE influences the variety of images that can be generated. A well-trained VAE allows for exploring a wider range of possibilities.
+* **Control**: The VAE can be used to control specific aspects of image generation, such as style, pose, or composition.
+
+In _Eikon Diffusion_, you have the flexibility to change the **VAE** model used for image generation:
+
+In **Select VAE** field: Use this field to choose your preferred VAE:
+* **(Default)**: The default VAE model is loaded with the base model.
+* **sdxl-vae-fp16-fix**: This model is a correction of the default version for imaging models loaded with Float16 precision. It avoids precision issues that can result in black images.
+* **taesdxl**: This is a tiny distilled version of Stable Diffusion's VAE that can decode latents incredibly quickly, almost instantaneously.
+
+**Comparing VAEs**
+
+Let's see how different VAEs can influence the final image.
+
+* **Recall:** Remember the image you generated previously using the Refiner.
+* **Switch VAEs:** Keep the Refiner settings the same, but now select the "_taesdxl_" model in the **Select VAE** field.
+* **Generate**: Click in Generate button to generate a new image using the **taesdxl** VAE.
+
+![image](https://github.com/user-attachments/assets/66b7bd7a-8d1f-41ae-99eb-12d5d17c5474)
+
+Compare: Observe the differences between the image generated with "sdxl-vae-fp16-fix" and the one generated with "taesdxl". How does the style and quality differ?
+|**sdxl-vae-fp16-fix**|**taesdxl**|
+| :-----------: | :-----------: |
+|<img src="https://github.com/user-attachments/assets/831ba863-485a-49f9-92f9-fb248b5bb3ac" width=512/>|<img src="https://github.com/user-attachments/assets/3540e85a-799b-474b-94d4-f9a337abfb05" width=512/>|
+
+You can expand Eikon Diffusion's capabilities by adding your own trained VAE models. Place your custom VAE models in the designated directory. By default, this is the "models/VAE" folder, but you can change this location in the "Settings" tab.
+
