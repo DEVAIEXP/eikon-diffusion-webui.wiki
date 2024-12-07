@@ -38,6 +38,10 @@ Click in **Generate** Button.
 
 Notice the differences in detail and sharpness between the two generated images.
 
+|**(No refiner)**|**Denoising steps start = 0.9**|**Denoising steps start = 0.8**|
+| :-----------: | :-----------: | :-----------: |
+|<img src="https://github.com/user-attachments/assets/a04a3d6c-eb32-4344-88b7-95977cf76a88" width=512/>|<img src="https://github.com/user-attachments/assets/d662b5dc-42c7-48ce-99d1-60d50c469113" width=512/>|<img src="https://github.com/user-attachments/assets/831ba863-485a-49f9-92f9-fb248b5bb3ac" width=512/>|
+
 **Important Note:**
 
 The Refiner works great on the base SDXL model, but on very fine-tuned models, it can sometimes have the opposite effect. For example, if you use a model that has incredibly realistic skin, applying the Refiner might smooth out the skin texture, making it look less natural.
