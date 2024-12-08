@@ -14,16 +14,16 @@ Make sure you've already set up Eikon Diffusion by following the step-by-step gu
 ![Quick tour prompt](https://github.com/user-attachments/assets/d2ab5397-b022-4fba-91ea-1eb83855c5ef)
 
 3. **Time to Get Creative!**
-   * Look for the "**Prompt**" text box in the interface. This is where you'll tell Eikon Diffusion what to create.
+   * Look for the **Prompt** text box in the interface. This is where you'll tell Eikon Diffusion what to create.
    * Type in: "_Picasso style, a squirrel_"
-   * Keep the "**Negative prompt**" field at the default value.
-   * Click the "**Generate**" button.
+   * Keep the **Negative prompt** field at the default value.
+   * Click the **Generate** button.
 
 Wait for the image to generate, you should see something like this:
 
 <p align="center"><img src="https://github.com/user-attachments/assets/366c459a-540e-4117-b2c4-ea6cacfcc19e" alt="Squirrel image" width=512></p>
 
-Just below the generated image, in the "**Image Info**" section, you'll see a list of parameters used to create it. These parameters are like secret ingredients that control the image generation process. We'll explore each parameter in more detail as we go through this tutorial, but for now, know that you can actually reload these parameters to generate a new image based on the same settings!
+Just below the generated image, in the **Image Info** section, you'll see a list of parameters used to create it. These parameters are like secret ingredients that control the image generation process. We'll explore each parameter in more detail as we go through this tutorial, but for now, know that you can actually reload these parameters to generate a new image based on the same settings!
 
 <p align="center"><img src="https://github.com/user-attachments/assets/fbb2a024-ce68-40c6-bcc7-a29a9cde5012" alt="Image info"></p>
 
@@ -33,10 +33,10 @@ If you're not sure how to write the perfect prompt for your desired image style,
 
 ![Prompt Style](https://github.com/user-attachments/assets/74fb4554-7788-45ca-8a50-61fea39d5166)
 
-* Look for the "**Prompt**" text box in the interface. This is where you'll tell Eikon Diffusion what to create.
+* Look for the **Prompt** text box in the interface. This is where you'll tell Eikon Diffusion what to create.
 * Type in: "_a squirrel_"
-* Select in **Style**: "Picasso"
-* Click the "**Generate**" button.
+* Select in **Style**: "_Picasso_"
+* Click the **Generate** button.
 
 That's it! Eikon Diffusion will now use its powerful AI to interpret your prompt and generate a unique image inspired by Picasso's style, featuring a charming squirrel.
 
@@ -47,7 +47,7 @@ Want to explore different ideas simultaneously? Eikon Diffusion lets you generat
 
 **How to Do It:**
 
-One Prompt Per Line: In the "**Prompt**" text box, simply type each prompt on a separate line.
+One Prompt Per Line: In the **Prompt** text box, simply type each prompt on a separate line.
 
 **For example:**
 
@@ -57,7 +57,7 @@ One Prompt Per Line: In the "**Prompt**" text box, simply type each prompt on a 
 
 ![Multiprompt](https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/quick_tour_3_multi_prompt.png)
 
-Generate: Click the "**Generate**" button, and Eikon Diffusion will create a separate image for each prompt.
+Generate: Click the **Generate** button, and Eikon Diffusion will create a separate image for each prompt.
 
 |**Image 1**|**Image 2**|**Image 3**|
 | :-----------: | :-----------: | :-----------: |
@@ -79,11 +79,11 @@ Eikon Diffusion's batch generation feature lets you easily create multiple varia
 **How to Use Batch Generation:**
 
 * Enter Your Prompts: Type your prompt(s) as described in the previous sections (either a single prompt or multiple prompts on separate lines).
-* Adjust the parameter "**Number of output images (per prompt)**" in the Eikon Diffusion interface. This setting determines how many images will be generated for each prompt.
+* Adjust the parameter **Number of output images (per prompt)** in the Eikon Diffusion interface. This setting determines how many images will be generated for each prompt.
 
 ![Batch generation](https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/quick_tour_3_batch_mode.png)
 
-* Generate: Click the "**Generate**" button. Eikon Diffusion will then create the specified number of images for each prompt.
+* Generate: Click the **Generate** button. Eikon Diffusion will then create the specified number of images for each prompt.
 
 **Benefits of Batch Generation:**
 
@@ -112,12 +112,12 @@ Want to learn more about each Sampler? Check out this link for detailed informat
 
 **Let's Test It Out!**
 
-Let's see how the "**DPM++ 2M Karras**" Sampler performs with our original prompt.
+Let's see how the **DPM++ 2M Karras** Sampler performs with our original prompt.
 
 * **Keep It Consistent**: To make a fair comparison, we need to use the same starting point for both images. You can either:
   * **Reload Parameters**: Click the button to reload the parameters from the last generated image.
-  * **Manually Enter the Seed**: In the interface, uncheck the "**Randomize seed**" option and in the "**Seed**" field, enter the seed number you see listed in the "**Image Info**" section of the previous image.
-* In the interface, select "**DPM++ 2M Karras**" from the Sampler dropdown menu.
+  * **Manually Enter the Seed**: In the interface, uncheck the **Randomize seed** option and in the **Seed** field, enter the seed number you see listed in the **Image Info** section of the previous image.
+* In the interface, select "_DPM++ 2M Karras_" from the **Sampler** dropdown menu.
 
 ![Select sampler](https://github.com/user-attachments/assets/40d42e23-0b23-46aa-aebf-5099ab47ac7d)
 
@@ -138,10 +138,10 @@ Now, generate a new image and observe the differences!
 
 Eikon Diffusion gives you flexibility in choosing the perfect resolution for your image.
 
-**Pixel Perfect:** Want complete control? Select the "**Pixel**" option and use the "**Width**" and "**Height**" selectors to enter your desired dimensions in pixels.
+**Pixel Perfect:** Want complete control? Select the **Pixel** option and use the **Width** and **Height** selectors to enter your desired dimensions in pixels.
 ![Pixel](https://github.com/user-attachments/assets/bb151a10-8b7a-441f-b764-63c46c6d56a7)
 
-**Aspect Ratio Magic:** Prefer a specific look and feel? Selete the "**Aspect ratio**" option and choose from our handy list of aspect ratio templates! Each template is pre-set to common image proportions, making it easy to get the right look.
+**Aspect Ratio Magic:** Prefer a specific look and feel? Selete the **Aspect ratio** option and choose from our handy list of aspect ratio templates! Each template is pre-set to common image proportions, making it easy to get the right look.
 ![Aspect ratio](https://github.com/user-attachments/assets/ae1fdf8c-1167-4d79-9847-abbd3725931b)
 
 **Aspect Ratio Templates:**
@@ -182,11 +182,11 @@ Eikon Diffusion is getting even better with the addition of two powerful new ups
 
 Remember that adorable squirrel we generated earlier? Let's give it a high-resolution makeover with SAFMN++!
 
-* Access the "**Upscaling**" tab.
+* Access the **Upscaling** tab.
 * Scroll down to the bottom of the SAFMN section.
-* Select the "**Use SAFMN++**" option.
-* Under "**Upscale**" select the "**4x**" option.
-* Click the "**Generate**" button.
+* Select the **Use SAFMN++** option.
+* Under **Upscale** select the _4x_ option.
+* Click the **Generate** button.
 
 ![Enable SAFMN](https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/quick_tour_6_safmn.png) ![Generate button](https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/quick_tour_7_generate_button.png)
 
@@ -249,10 +249,10 @@ Here, "_1.3_" represents the weight we assign to "**ball of yarn**". A weight hi
 It's time to try it out!
 
 Test it yourself by adjusting these settings in the interface:
-* Enter the "**Prompt**" with the desired weight: For example, you could try "_Persian cat playing with a ball of yarn:1.5_".
-* Remove the "**Negative prompt**": For this exercise, leave the negative prompt field empty.
-* Change the "**Prompt method**" value to "_Long prompt weighted_": This tells the system to use the weighting you've defined.
-* Click the "**Generate**" button: Now, watch as the AI creates an image based on your weighted prompt!
+* Enter the **Prompt** with the desired weight: For example, you could try "_Persian cat playing with a ball of yarn:1.5_".
+* Remove the **Negative prompt**: For this exercise, leave the negative prompt field empty.
+* Change the **Prompt method** value to "_Long prompt weighted_": This tells the system to use the weighting you've defined.
+* Click the **Generate** button: Now, watch as the AI creates an image based on your weighted prompt!
 
 ![Lpw prompt](https://github.com/user-attachments/assets/68bad92c-6815-4cfd-b6ab-7762beab4024)
 
@@ -263,7 +263,7 @@ Now that you've seen how to use it, let's see how it performs with a longer prom
 
 Let's use an example provided by [Andrew Zhu](https://github.com/xhinker/sd_embed?tab=readme-ov-file) and compare the results of the long prompt applied in the normal method and in the Long Prompt Weighted method. This will help us understand the benefits of using Long Prompt Weighting for more complex prompts.
 
-* Put these prompts in the "**Prompt**" and "**Negative prompt**" field:
+* Put these prompts in the **Prompt** and **Negative prompt** field:
 
 ****Prompt:****
 > _A whimsical and creative image depicting a hybrid creature that is a mix of a waffle and a hippopotamus. This imaginative creature features the distinctive, bulky body of a hippo, but with a texture and appearance resembling a golden-brown, crispy waffle.  The creature might have elements like waffle squares across its skin and a syrup-like sheen. It's set in a surreal environment that playfully combines a natural water habitat of a hippo with elements of a breakfast table setting, possibly including oversized utensils or plates in the background. The image should evoke a sense of playful absurdity and culinary fantasy_.
@@ -271,11 +271,11 @@ Let's use an example provided by [Andrew Zhu](https://github.com/xhinker/sd_embe
 **Negative prompt:**
 > _skin spots, acnes, skin blemishes, age spot, (ugly:1.2), (duplicate:1.2), (morbid:1.21), (mutilated:1.2), (tranny:1.2), mutated hands, (poorly drawn hands:1.5), blurry, (bad anatomy:1.2), (bad proportions:1.3), extra limbs, (disfigured:1.2), (missing arms:1.2), (extra legs:1.2), (fused fingers:1.5), (too many fingers:1.5), (unclear eyes:1.2), lowers, missing fingers, extra digit, bad hands, (extra arms and legs), (worst quality:2), (low quality:2), (normal quality:2), lowres, ((monochrome)), ((grayscale))_
 
-* Change the "**Prompt method**" value to "_Long prompt weighted_".
-* Use this "**Seed**" number: _1679219438_.
-* Make sure the "**Randomize Seed**" option is unchecked.
+* Change the **Prompt method** value to "_Long prompt weighted_".
+* Use this **Seed** number: _1679219438_.
+* Make sure the **Randomize Seed** option is unchecked.
 * Keep sampler in "_DPM++ 2M Karras_".
-* Click the "**Generate**" button.
+* Click the **Generate** button.
 
 ![Long prompt](https://github.com/user-attachments/assets/ef9eea8b-9b91-4fe3-a21a-ba4e60598ac7)
 
@@ -351,10 +351,10 @@ Compel uses a simple scaling system:
 Now let's see how **Compel** performs in practice!
 
 Test it yourself by adjusting these settings in the interface:
-* Enter the "**Prompt**" with the desired weight: For example, you could try "_Persian cat playing with a (ball of yarn)++_".
-* Remove the "**Negative prompt**": For this exercise, leave the negative prompt field empty.
-* Change the "**Prompt method**" value to "_Long prompt weighted_": This tells the system to use the weighting you've defined.
-* Click the "**Generate**" button: Now, watch as the AI creates an image based on your weighted prompt!
+* Enter the **Prompt** with the desired weight: For example, you could try "_Persian cat playing with a (ball of yarn)++_".
+* Remove the **Negative prompt**: For this exercise, leave the negative prompt field empty.
+* Change the **Prompt method** value to "_Long prompt weighted_": This tells the system to use the weighting you've defined.
+* Click the **Generate** button: Now, watch as the AI creates an image based on your weighted prompt!
 
 ![Compel prompt](https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/quick_tour_19_compel_prompt.PNG)
 
@@ -383,11 +383,11 @@ Let's use the same example before with the same settings, but changing only the 
 **Negative prompt:**
 > _skin spots, acnes, skin blemishes, age spot, (ugly)1.2, (duplicate)1.2, (morbid)1.21, (mutilated)1.2, (tranny)1.2, mutated hands, (poorly drawn hands)1.5, blurry, (bad anatomy)1.2, (bad proportions)1.3, extra limbs, (disfigured)1.2, (missing arms)1.2, (extra legs)1.2, (fused fingers)1.5, (too many fingers)1.5, (unclear eyes)1.2, lowers, bad hands, missing fingers, extra digit, (extra arms and legs), (worst quality)2, (low quality)2, (normal quality)2, lowres, ((monochrome)), ((grayscale))_
 
-* Change the "**Prompt method**" value to "_Compel_".
-* Use this "**Seed**" number: _1679219438_.
-* Make sure the "**Randomize Seed**" option is unchecked.
+* Change the **Prompt method** value to "_Compel_".
+* Use this **Seed** number: _1679219438_.
+* Make sure the **Randomize Seed** option is unchecked.
 * Keep sampler in "_DPM++ 2M Karras_".
-* Click the "**Generate**" button.
+* Click the **Generate** button.
 
 ![Compel long prompt](https://github.com/user-attachments/assets/ef46974c-6548-4513-8369-379e398e5d2d)
 
@@ -422,14 +422,14 @@ While CLIP skip doesn't affect SDXL models, we've kept this feature in _Eikon Di
 
 **Let's illustrate this with a practical example.**
 
-* Look for the "**Prompt**" text box in the interface. This is where you'll tell Eikon Diffusion what to create.
+* Look for the **Prompt** text box in the interface. This is where you'll tell Eikon Diffusion what to create.
 * Type in: "_Picasso style, a squirrel_"
 * Select in **Prompt method**: "_Normal_"
 * In the **CLIP skip** field, enter: _0_, 
-* Select in **Sampler**: "DPM++ 2M Karras"
+* Select in **Sampler**: "_DPM++ 2M Karras_"
 * In the **Seed** field, enter: "_1176128203_"
-* Make sure the "**Randomize Seed**" option is unchecked.
-* Click the "**Generate**" button.
+* Make sure the **Randomize Seed** option is unchecked.
+* Click the **Generate** button.
 
 ![image](https://github.com/user-attachments/assets/9a3e7d46-e39a-4b65-998a-39fb84705f63)
 
@@ -470,10 +470,10 @@ If you experiment with various settings and encounter difficulties achieving the
 
 Now, let's explore how different guidance scales shape our new image!
 
-* In the "**Prompt**" field, type: "_portrait photo of an old warrior chief_".
-* Select "**DPM++ 2M Karras**" from the Sampler dropdown menu.
-* In the "**Seed**" field, enter: _6_.
-* Make sure the "**Randomize Seed**" option is unchecked.
+* In the **Prompt** field, type: "_portrait photo of an old warrior chief_".
+* Select "_DPM++ 2M Karras_" from the **Sampler** dropdown menu.
+* In the **Seed** field, enter: _6_.
+* Make sure the **Randomize Seed** option is unchecked.
 * Our **Guidance scale** is already set to the default value of _7_, which is a good starting point.
 * Click the "**Generate**" button and watch as was generated!
 
@@ -555,8 +555,8 @@ This controlled "disruption" forces the AI to work harder to reconstruct the ima
 
 Let's see PAG in action in the image we generated previously.
 
-* In the **PAG **section of the interface, check the "**Use PAG**" checkbox. 
-* Click the "**Generate**" button again and compare the results.
+* In the **PAG** section of the interface, check the **Use PAG** checkbox. 
+* Click the **Generate** button again and compare the results.
 
 ![Enable PAG](https://github.com/user-attachments/assets/19c436c3-acda-409a-9d80-8ff50971de89)
 
@@ -567,7 +567,7 @@ Let's see PAG in action in the image we generated previously.
 ### Guidance scale
 Just like CFG Guidance scale, you can control the intensity of PAG's influence changing the parameter Guidance scale.
 
-Think of "**Guidance scale**" as the volume knob for PAG.
+Think of **Guidance scale** as the volume knob for PAG.
 
 * **Higher guidance scale (e.g., 5-7):** Imagine turning up the volume on PAG. This leads to images with more defined structures and fewer visual glitches. However, just like with in CFG, excessively high values can result in smoother textures and slight saturation in the images.
 * **Lower guidance scale (e.g., 1-3):** This is like turning down the volume. It allows for more creative freedom, potentially leading to more abstract or dreamlike results.
@@ -604,11 +604,11 @@ The power of PAG doesn't stop at simply turning it on or off. Eikon Diffusion gi
 
 Think of the model as a complex machine with many interconnected gears. Each layer represents a different stage of processing, refining the image as it moves through the system.
 
-By default, PAG focuses on the "_mid_" blocks – the layers responsible for shaping the core structure and details of the image. However, you can change "**Layers blocks**" field to target other layers, tailoring PAG's influence to achieve specific effects.
+By default, PAG focuses on the "_mid_" blocks – the layers responsible for shaping the core structure and details of the image. However, you can change **Layers blocks** field to target other layers, tailoring PAG's influence to achieve specific effects.
 
 Let's generate two more examples by changing the layers, first we will generate an image using the layers "**down.blocks.2** and **up.blocks.1.attn.0**" and then another image with only the layer "**down.blocks.2**"
 
-Set the "**Adaptive scale**" value back to _0_ and change the values ​​of the "**Layers block**" parameter to the values ​​in the image below and compare the different results
+Set the **Adaptive scale** value back to _0_ and change the values ​​of the **Layers block** parameter to the values ​​in the image below and compare the different results
 |**down.blocks.2** and **up.blocks.1.attn.0**|**down.blocks.2**|
 | :-----------: | :-----------: |
 |<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/quick_tour_12_pag_layers_1.PNG"/>|<img src="https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/quick_tour_12_pag_layers_2.PNG"/>|
@@ -736,8 +736,8 @@ Tensor maximizing is like encouraging the artist to explore the full spectrum of
 
 Now that you understand the concepts behind latent space refinement, it's time to see it in action.
 
-* Head over to the "**Generation**" tab in _Eikon Diffusion_. You'll find a section labeled "**Latent space refinement**".
-* Make sure the checkbox next to "**Use latent space refinement**" is ticked.
+* Head over to the **Generation** tab in _Eikon Diffusion_. You'll find a section labeled **Latent space refinement**.
+* Make sure the checkbox next to **Use latent space refinement** is ticked.
 
 ![Enable latent space](https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/quick_tour_16_enable_latent_filter.PNG)
 
@@ -769,7 +769,7 @@ A few subtle adjustments can make all the difference in bringing your vision to 
 
 Lets see how it works:
 
-* Navigate to the "**Post-processing**" tab. Make sure the checkbox next to "**Use image filters**" is ticked.
+* Navigate to the **Post-processing** tab. Make sure the checkbox next to **Use image filters** is ticked.
 
 ![Enable image filter](https://huggingface.co/datasets/DEVAIEXP/eikon-docs/resolve/main/quick_tour_17_enable_image_filters.PNG)
 
@@ -839,5 +839,24 @@ Style Aligned is like having a built-in style guide. Instead of providing a sepa
 
 **Benefits of Style Aligned**
 
-**Consistency**: Create a set of images with a unified "macro photography" aesthetic, even when using different prompts describing various objects or scenes.
-**Efficiency**: No need to find a separate reference image – the first generated image automatically sets the style.
+* **Consistency**: Create a set of images with a unified "macro photography" aesthetic, even when using different prompts describing various objects or scenes.
+* **Efficiency**: No need to find a separate reference image – the first generated image automatically sets the style.
+
+**Let's explore the power of Style Aligned**
+
+* In the "**Prompt**" field, type one prompt per line: 
+>   <p><i>a toy train. macro photo. 3d game asset</i></p>
+>   <p><i>a toy airplane. macro photo. 3d game asset</i></p>
+>   <p><i>a toy bicycle. macro photo. 3d game asset</i></p>
+>   <p><i>a toy car. macro photo. 3d game asset</i></p>
+>   <p><i>a toy boat. macro photo. 3d game asset.</i></p>
+* In **Prompt method** select "_Normal_".
+* Select "_DPM++ 2M Karras_" from the **Sampler** dropdown menu.
+* In the **Seed**" field, enter: _827980458_.
+* In **Randomize Seed** keep this unchecked if you want see this seed example or check it to random seed.
+* Check **Apply style aligned** option.
+
+Note: You can apply PAG if you want an improved result.
+
+* Click the **Generate** button to generate images.
+
