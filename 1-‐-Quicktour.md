@@ -860,3 +860,14 @@ Note: You can apply PAG if you want an improved result.
 
 * Click the **Generate** button to generate images.
 
+![image](https://github.com/user-attachments/assets/62f79653-2c7c-4e20-9eda-817ad8ee2c70)
+
+**Style aligned without PAG**
+|**train**|**airplane**|**bicycle**|**car**|**boat**|
+| :-----------: | :-----------: | :-----------: |:-----------: |:-----------: |
+|<img src="https://github.com/user-attachments/assets/7cdf2837-5a89-4276-9921-e99ae7ae899b" width=512/>|<img src="https://github.com/user-attachments/assets/0da0c94c-789a-40b0-ad58-8673502b483a" width=512/>|<img src="https://github.com/user-attachments/assets/9660ff74-40d0-437e-be03-0783ffd6430f" width=512/>|<img src="https://github.com/user-attachments/assets/a682b014-0619-443e-9dbb-f5fe8855ff4d" width=512/>|<img src="https://github.com/user-attachments/assets/de009653-ffb5-4b98-a404-b27a6be0fc32" width=512/>|
+
+**Style aligned with PAG**
+|**train**|**airplane**|**bicycle**|**car**|**boat**|
+| :-----------: | :-----------: | :-----------: |:-----------: |:-----------: |
+|<img src="https://github.com/user-attachments/assets/f49f1be9-c665-47af-bcc6-e83b7489ecf7" width=512/>|<img src="https://github.com/user-attachments/assets/4ba3d12e-6760-4128-b3b2-6423499abc86" width=512/>|<img src="https://github.com/user-attachments/assets/da89ed2a-a00f-44e1-b2c4-293d3b524348" width=512/>|<img src="https://github.com/user-attachments/assets/72c88b80-f00f-41f8-9b59-067e14779856" width=512/>|<img src="https://github.com/user-attachments/assets/3be785a0-237c-4168-9111-62f6dddceb52" width=512/>|
