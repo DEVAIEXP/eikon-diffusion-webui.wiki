@@ -823,3 +823,21 @@ Lets try:
 You may need to readjust the other parameters already applied to get a better result. In our test, it was necessary to increase the **PAG** guidance scale from _2.0_ to _3.0_ to get a better result with **PAG**.
 
 DeepCache is a great option if you need to generate images quickly and are willing to accept a small potential decrease in quality. However, if time is not a major concern, you can achieve the highest possible quality by disabling **DeepCache**.
+
+# Style Aligned
+
+Have you ever wanted to generate a series of images that share a consistent style, even when using different prompts? That's where Style Aligned comes in.
+
+Imagine you're creating a set of images for a 3D game asset, and you want them all to have a consistent "macro photography" look.
+
+**How it Works**
+
+Style Aligned is like having a built-in style guide. Instead of providing a separate reference image, Eikon Diffusion uses the first image it generates as the style reference for all subsequent images.
+
+* **First Image**: The initial image generated acts as the blueprint for the style.
+* **Subsequent Images**: When you generate additional images, Style Aligned ensures that the new images maintain a similar "macro photography" aesthetic as the first generated image.
+
+**Benefits of Style Aligned**
+
+**Consistency**: Create a set of images with a unified "macro photography" aesthetic, even when using different prompts describing various objects or scenes.
+**Efficiency**: No need to find a separate reference image – the first generated image automatically sets the style.
