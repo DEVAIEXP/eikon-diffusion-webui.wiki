@@ -871,3 +871,7 @@ Note: You can apply PAG if you want an improved result.
 |**train**|**airplane**|**bicycle**|**car**|**boat**|
 | :-----------: | :-----------: | :-----------: |:-----------: |:-----------: |
 |<img src="https://github.com/user-attachments/assets/f49f1be9-c665-47af-bcc6-e83b7489ecf7" width=512/>|<img src="https://github.com/user-attachments/assets/4ba3d12e-6760-4128-b3b2-6423499abc86" width=512/>|<img src="https://github.com/user-attachments/assets/da89ed2a-a00f-44e1-b2c4-293d3b524348" width=512/>|<img src="https://github.com/user-attachments/assets/72c88b80-f00f-41f8-9b59-067e14779856" width=512/>|<img src="https://github.com/user-attachments/assets/3be785a0-237c-4168-9111-62f6dddceb52" width=512/>|
+
+**Style Aligned** is a powerful tool that unlocks new levels of creative control in _Eikon Diffusion_. By ensuring consistency across a series of images, it empowers you to build cohesive visual narratives with ease.
+
+Don't be afraid to experiment! Play with different prompts, styles to discover the full potential of Style Aligned. As you become more familiar with this feature, you'll find yourself creating truly remarkable and unified image sets.
