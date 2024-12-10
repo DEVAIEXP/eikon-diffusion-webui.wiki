@@ -96,3 +96,30 @@ Compare: Observe the differences between the image generated with "sdxl-vae-fp16
 
 You can expand Eikon Diffusion's capabilities by adding your own trained VAE models. Place your custom VAE models in the designated directory. By default, this is the "models/VAE" folder, but you can change this location in the "Settings" tab.
 
+# LoRA
+
+## Unleash the Power of Customization with LoRA (Low-Rank Adaptation) in Eikon Diffusion!
+
+Imagine being able to specialize your AI, making it excel at generating specific types of images, like stunning landscapes, intricate portraits, or even unique art styles. That's the magic of LoRA!
+
+**Understanding LoRA: A Simplified Explanation**
+
+Think of a large language model like a vast library filled with knowledge. While it's incredibly powerful, it might not be specialized in a particular area. LoRA is like adding a dedicated wing to this library, focusing on a specific topic. Instead of retraining the entire library (which would be incredibly time-consuming and resource-intensive), LoRA adds a smaller, focused collection of books (new weights) that enhance the library's expertise in that specific area.
+
+**Benefits of LoRA**
+
+* **Efficiency:** LoRA significantly reduces training time and computational resources compared to full model fine-tuning.
+* **Accessibility:** Smaller file sizes make LoRA models easier to store, share, and use, even on consumer-grade GPUs.
+* **Customization:** Tailor Eikon Diffusion to your specific needs and creative vision.
+
+**How LoRA Works in Eikon Diffusion**
+
+_Eikon Diffusion_ leverages pre-trained LoRA models to allow you to specialize the model for specific tasks or aesthetics. This means you can:
+
+* **Use specialized image generators:** Load a LoRA model trained to excel at generating a particular type of image, like anime characters, photorealistic landscapes, or abstract art.
+* **Enhance existing styles:** Load a LoRA model that fine-tunes a pre-trained model to better match your artistic preferences.
+* **Explore unique aesthetics:** Load LoRA models trained on custom datasets to discover new creative possibilities.
+
+**Getting Started with LoRA in Eikon Diffusion**
+
+In the upcoming sections, we'll delve into the practical aspects of using LoRA in Eikon Diffusion. 
