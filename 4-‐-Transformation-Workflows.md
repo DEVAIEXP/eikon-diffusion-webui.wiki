@@ -8,7 +8,7 @@ But first, let's shed some light on what IP-Adapter and ControlNet are and how t
 
 ## IP-Adapter: Guiding Your Image Generation with Images
 
-IP-Adapter (Image Prompt Adapter) is like a special tool that lets you use images to guide the image generation process in Eikon Diffusion. Imagine it as a bridge between your visual ideas and the AI's creative power.
+**IP-Adapter** (Image Prompt Adapter) is like a special tool that lets you use images to guide the image generation process in Eikon Diffusion. Imagine it as a bridge between your visual ideas and the AI's creative power.
 
 **Here's how it works**
 
@@ -34,3 +34,32 @@ IP-Adapter opens up exciting possibilities:
 * **Multi IP-Adapter:** Combine multiple image prompts for complex compositions.
 * **Structural Control:** Pair IP-Adapter with ControlNet (explained next!) for even finer control over shapes, poses, and other image elements.
 * **Style & Layout Control:** Imagine extracting the artistic style of a painting or the layout of a photograph and applying it to a completely different subject. This is possible and will be further detailed in the following topics.
+
+## ControlNet: Taking the Reins with Image Guidance
+
+**ControlNet** is a feature that gives you even more precise control over your image generation in Eikon Diffusion. Think of it as adding an extra layer of instructions to guide the AI.
+
+**How It Works**
+
+ControlNet works by using an additional input image to influence the generation process. This "_control image_" can be various things:
+
+* **Edges:** A simple outline of shapes.
+* **Sketches:** Your own rough drawings.
+* **Poses:** Information about the position of people or objects.
+* **Depth Maps:** Data showing how far away objects are from the viewer.
+
+And many more!
+
+**Fine-Tuning Made Easy**
+
+ControlNet is designed to be efficient. It leverages the knowledge of a pre-trained diffusion model (the core AI) while adding a specialized component trained on your control image. This means you don't have to train the entire model from scratch, saving time and resources.
+
+**Unlocking Creative Potential**
+
+ControlNet opens up a world of possibilities:
+
+* **Text-to-Image:** Generate images from text descriptions with even more accuracy and control.
+* **Image-to-Image:** Transform one image into another while preserving specific features.
+* **Inpainting:** Fill in missing parts of an image while adhering to the surrounding context.
+
+This guide will walk you through using ControlNet for these tasks and more! When we are applying the workflows in Eikon diffusion you will see how the main types of "_control image_" most used work.
