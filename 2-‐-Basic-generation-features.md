@@ -124,7 +124,7 @@ _Eikon Diffusion_ leverages pre-trained LoRA models to allow you to specialize t
 
 At _Eikon Diffusion_, we provide two pre-trained LoRA models to kickstart your creative journey: "**SDXL offset Lora**" and "**XL more art-full**". These models demonstrate the power of LoRA, allowing you to enhance and specialize _Eikon Diffusion_ without the need for extensive training.
 
-Let's dive into the first model:
+**Let's dive into the first model:**
 
 ### SDXL offset Lora
 
@@ -143,7 +143,7 @@ What does this mean for your images?
 **Recommended Usage**
 * **Scale:** Start with a scale of 50% (0.5) and experiment from there.
 
-Let's test it!
+**Let's test it!**
 
 Fill in these values ​​in the Eikon Diffusion generation tab:
 
@@ -179,7 +179,7 @@ After this you can generate again just by changing the scale value to 1.0 and th
 
 This LoRA is to enhance/improve the image to make it more aesthetic/artistic/creative and detailed. This LoRA also contains training for aerial photos and for this it should be used with the keywords "Aerial" at the beginning of the prompt:
 
-In addition, other keywords can be added such as: 'river,' 'house,' 'city,' 'forest,' 'sea,' 'water,' 'rock,' 'snow,' 'sand'.
+In addition, other keywords can be added such as: 'river','house','city','forest','sea','water','rock','snow','sand'.
 
 To determine the model's inherent image enhancement abilities, we will perform an initial test without utilizing keywords.
 
@@ -193,3 +193,38 @@ Fill in these values ​​in the Eikon Diffusion generation tab:
 * **Randomize seed**: Keep it unchecked
 
 Click the **Generate** button.
+
+![image](https://github.com/user-attachments/assets/591717e3-d7cd-46d0-a881-5e009d68a7bb)
+
+After this, let's apply the LoRA parameter.
+
+* Click on the "**LoRA's**" tab next to the "**Generation**" tab.
+* In the **"LoRA model"** field, select the model "_xl_more_art-full_v1.safetensors_"
+* Click the **"+"** button to add the selected model.
+* In the **"LoRA scale"** field of the added model, change the value to: _1.0_
+
+Click the **Generate** button again.
+
+![image](https://github.com/user-attachments/assets/4d0307bb-e2ae-4e5d-9fdc-f49377dc42ed)
+
+Now, add "city" keyword at the beginning of the prompt and generate again:
+
+* **Prompt**: "_city, Raw photo, front view, 8k uhd, dslr, soft lighting, high quality, film grain, Fujifilm XT3, Hyperdetailed Samurai Man, Landscaping, Iranian background, at Dusk, Orientalism Art, Film grain_" 
+
+**Compare the results**
+
+|**No LoRA**|**scale=1.0**|**with keyword "city" - scale=1.0**
+| :-----------: | :-----------: |:-----------: |
+|<img src="https://github.com/user-attachments/assets/0b14919f-4afb-4b7c-ac66-f8f07b3e75d9" width=512/>|<img src="https://github.com/user-attachments/assets/221b592a-178c-44c2-949a-fda02f750ad5" width=512/>|<img src="https://github.com/user-attachments/assets/4de7366e-01bc-4ecc-bfa7-82901368c619" width=512/>|
+
+**Aerial images**
+
+To generate Aerial images you can add the keyword "Aerial" at the beginning of the prompt, followed by the other keywords you want. Then add the text of your prompt, as in the following examples:
+
+* **Prompt 1:** "_Aerial, big rocks, water, river, snow, road, water, big stylized shape of a light blue bear head made of ice and rocks, land art_"
+* **Prompt 2:** "_Aerial, big rocks, sand, river, road, water, big stylized shape of a horse made of rocks, beach, land art_"
+
+**So that's it!**
+|**Prompt 1**|**Prompt 2**|
+| :-----------: | :-----------: |
+|<img src="https://github.com/user-attachments/assets/5d589b7f-2f71-4b3b-9d92-7c055b6af539" width=512/>|<img src="https://github.com/user-attachments/assets/c2687712-5e64-41a2-891b-d7cfeff41e0a" width=512/>|
