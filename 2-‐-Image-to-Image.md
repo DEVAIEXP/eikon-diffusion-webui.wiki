@@ -1,4 +1,4 @@
-# Image-to-Image Guide
+# Introduction
 
 You've learned how to create images from text prompts. But what if you want to create a new image inspired by an existing one? Eikon Diffusion's Image-to-Image feature lets you do just that!
 
