@@ -54,6 +54,8 @@ The Refiner works great on the base SDXL model, but on very fine-tuned models, i
 
 By leveraging the power of the Refiner, Eikon Diffusion empowers you to create stunningly realistic and high-quality images with ease.
 
+You can add new refiner models in the designated directory. By default, this is the "_models/Refiner_" folder, but you can change this location in the "Settings" tab.
+
 # VAE
 
 The VAE (Variational Autoencoder) plays a vital role in Stable Diffusion's image generation process.
@@ -89,12 +91,13 @@ Let's see how different VAEs can influence the final image.
 
 ![image](https://github.com/user-attachments/assets/66b7bd7a-8d1f-41ae-99eb-12d5d17c5474)
 
-Compare: Observe the differences between the image generated with "sdxl-vae-fp16-fix" and the one generated with "taesdxl". How does the style and quality differ?
+Observe the differences between the image generated with "sdxl-vae-fp16-fix" and the one generated with "taesdxl". How does the style and quality differ?
+
 |**sdxl-vae-fp16-fix**|**taesdxl**|
 | :-----------: | :-----------: |
 |<img src="https://github.com/user-attachments/assets/831ba863-485a-49f9-92f9-fb248b5bb3ac" width=512/>|<img src="https://github.com/user-attachments/assets/3540e85a-799b-474b-94d4-f9a337abfb05" width=512/>|
 
-You can expand Eikon Diffusion's capabilities by adding your own trained VAE models. Place your custom VAE models in the designated directory. By default, this is the "models/VAE" folder, but you can change this location in the "Settings" tab.
+You can expand Eikon Diffusion's capabilities by adding your own trained VAE models. Place your custom VAE models in the designated directory. By default, this is the "_models/VAE_" folder, but you can change this location in the "Settings" tab.
 
 # LoRA
 
@@ -228,3 +231,5 @@ To generate Aerial images you can add the keyword "Aerial" at the beginning of t
 |**Prompt 1**|**Prompt 2**|
 | :-----------: | :-----------: |
 |<img src="https://github.com/user-attachments/assets/5d589b7f-2f71-4b3b-9d92-7c055b6af539" width=512/>|<img src="https://github.com/user-attachments/assets/c2687712-5e64-41a2-891b-d7cfeff41e0a" width=512/>|
+
+You can add new LoRA models in the designated directory. By default, this is the "models/LoRA" folder, but you can change this location in the "Settings" tab.
