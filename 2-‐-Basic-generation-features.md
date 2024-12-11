@@ -122,4 +122,74 @@ _Eikon Diffusion_ leverages pre-trained LoRA models to allow you to specialize t
 
 **Getting Started with LoRA in Eikon Diffusion**
 
-In the upcoming sections, we'll delve into the practical aspects of using LoRA in Eikon Diffusion. 
+At _Eikon Diffusion_, we provide two pre-trained LoRA models to kickstart your creative journey: "**SDXL offset Lora**" and "**XL more art-full**". These models demonstrate the power of LoRA, allowing you to enhance and specialize _Eikon Diffusion_ without the need for extensive training.
+
+Let's dive into the first model:
+
+### SDXL offset Lora
+
+This LoRA is designed for SDXL 1.0 (Base) and adds Offset Noise to the model, a technique developed by **KaliYuga** for StabilityAI. Offset Noise essentially expands the range of brightness and darkness in an image, resulting in a more dramatic contrast.
+
+What does this mean for your images?
+
+* **Enhanced Contrast:** At lower percentages, this LoRA subtly improves the contrast and overall perceived quality of your images.
+* **Dramatic Darkness:** At higher percentages, it becomes a powerful tool for creating images with deep blacks and a striking, almost cinematic look, perfect for nighttime scenes or moody atmospheres.
+
+**Key Features**
+
+* **Small File Size:** This LoRA is only 50 megabytes, making it easy to download and use.
+* **Keyword Control:** The LoRA was trained with the keyword "contrasts," allowing you to activate the high-contrast effect by this keyword in your prompts.
+
+**Recommended Usage**
+* **Scale:** Start with a scale of 50% (0.5) and experiment from there.
+
+Let's test it!
+
+Fill in these values ​​in the Eikon Diffusion generation tab:
+
+* **Prompt**: "_contrasts dark-grasshrooms, side profile of cat head, mushrooms, dark, backlit, low key, sidelight, high contrast_"
+* **Negative prompt**: keep it empty.
+* **Prompt method**: "_Normal_"
+* **Sampler**: "_Euler_"
+* **Seed**: _895001581_
+* **Randomize seed**: Keep it unchecked
+
+Click the **Generate** button.
+
+![image](https://github.com/user-attachments/assets/f8fa1913-4860-40b0-9df7-874e450508ac)
+
+So after generating the first image without LoRA applied. Let's apply the LoRA parameter.
+
+* Click on the "**LoRA's**" tab next to the "**Generation**" tab.
+* In the **"LoRA model"** field, select the model "_sd_xl_offset_example-lora_1.0.safetensors_"
+* Click the **"+"** button to add the selected model.
+* In the **"LoRA scale"** field of the added model, change the value to: _0.5_
+
+Click the **Generate** button again.
+
+![image](https://github.com/user-attachments/assets/6e5050a0-120e-49af-a47c-88a6c7e5408b)
+
+After this you can generate again just by changing the scale value to 1.0 and then compare the results:
+
+|**No LoRA**|**scale=0.5**|**scale=1.0**
+| :-----------: | :-----------: |:-----------: |
+|<img src="https://github.com/user-attachments/assets/c6b847f9-5514-41e0-837a-d21a076f12bd" width=512/>|<img src="https://github.com/user-attachments/assets/a3860325-0ec1-4754-a637-fffc2121aa17" width=512/>|<img src="https://github.com/user-attachments/assets/8b081663-3478-4bf0-aff8-b44529566fb0" width=512/>|
+
+### XL more art-full
+
+This LoRA is to enhance/improve the image to make it more aesthetic/artistic/creative and detailed. This LoRA also contains training for aerial photos and for this it should be used with the keywords "Aerial" at the beginning of the prompt:
+
+In addition, other keywords can be added such as: 'river,' 'house,' 'city,' 'forest,' 'sea,' 'water,' 'rock,' 'snow,' 'sand'.
+
+To determine the model's inherent image enhancement abilities, we will perform an initial test without utilizing keywords.
+
+Fill in these values ​​in the Eikon Diffusion generation tab:
+
+* **Prompt**: "_Raw photo, front view, 8k uhd, dslr, soft lighting, high quality, film grain, Fujifilm XT3, Hyperdetailed Samurai Man, Landscaping, Iranian background, at Dusk, Orientalism Art, Film grain_"
+* **Negative prompt**: "_blurry, blurred detail, poorly hands, poorly face, enhanced hands, missing fingers, mutated hands, fused fingers, deformed, malformed limbs, disfigured, watermarked, text, extremely grainy, very chromatic aberration, oversaturated, asian._"
+* **Prompt method**: "_Normal_"
+* **Sampler**: "_DPM++ 2M SDE Karras_"
+* **Seed**: _606539276_
+* **Randomize seed**: Keep it unchecked
+
+Click the **Generate** button.
