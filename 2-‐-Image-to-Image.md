@@ -36,13 +36,13 @@ Let's take a closer look at how this works:
 
 **1 - An astronaut**
 
-Let's start with a cool sample image. You'll find it in the _assets/Image-to-image/astronaut.png_ folder.
+Let's start with a cool sample image. You'll find it in the _assets_ folder.
 
 * **Find the "Use image as input" option:** Head over to the **Process** tab and look for this checkbox. Make sure it's selected.
 
 ![image](https://github.com/user-attachments/assets/98bd64f9-3dc3-4dc7-be1e-d5d20d6b2b9f)
 
-* On the left click on the **Drop File Here** option and select the image in the folder: _assets/Image-to-image/astronaut.png_
+* On the left click on the **Drop File Here** option and select the image in the folder: _assets/astronaut.png_
 
 ![image](https://github.com/user-attachments/assets/69a8eb3b-5bf1-41b5-88d5-1716d06da69a)
 
@@ -69,3 +69,19 @@ The "**Denoising Strength Ratio**" slider lets you fine-tune the balance between
 |**Strength ratio=0.65**|**Strength ratio=0.7**|**Strength ratio=0.75**|**Strength ratio=0.8**|
 | :-----------: | :-----------: |:-----------: |:-----------: |
 |<img src="https://github.com/user-attachments/assets/4d8472db-5156-42fa-b40a-33abae8bc0c1" width=512/>|<img src="https://github.com/user-attachments/assets/a36bd3a3-1bc2-4d46-934a-d13e28a2e8d8" width=512/>|<img src="https://github.com/user-attachments/assets/7bf6e921-f38d-4f8f-aa76-a6acb66d8d37" width=512/>|<img src="https://github.com/user-attachments/assets/46d3478d-1b53-4c03-abaa-1e0ae2f859f5" width=512/>|
+
+# Batch Generation
+
+You can also generate images in batches, just select the number of images you want as input. You must type a prompt for each image in the same order they are displayed in the interface, from left to right and always starting at the next row in the grid.
+
+Let's see an example:
+
+Do the same steps as you did previously, however, just select one more image from the same directory.
+
+* Select "_assets/astronaut.png and and _assets/astronaut horse.png" image.
+* Provide Prompts: an astronaut riding a horse in mars, detailed, 8k
+an astronaut in a jungle, cold color palette, muted colors, detailed, 8k
+
+
+
+Generate: Click "Generate" and Eikon Diffusion will create all four images based on your prompts!
