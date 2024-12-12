@@ -29,3 +29,38 @@ Experiment with different combinations of strength, orientation scale, and negat
 
 * **High Strength + High Guidance Scale:** Unleash maximum creativity!
 * **Low Strength + Low Guidance Scale:** Create subtle variations of your starting image.
+
+# Image-to-Image generation
+
+Let's take a closer look at how this works:
+
+**1 - An astronaut**
+
+Let's start with a cool sample image. You'll find it in the _assets/Image-to-image/astronaut.png_ folder.
+
+* **Find the "Use image as input" option:** Head over to the **Process** tab and look for this checkbox. Make sure it's selected.
+
+![image](https://github.com/user-attachments/assets/98bd64f9-3dc3-4dc7-be1e-d5d20d6b2b9f)
+
+* On the left click on the **Drop File Here** option and select the image in the folder: _assets/Image-to-image/astronaut.png_
+
+![image](https://github.com/user-attachments/assets/69a8eb3b-5bf1-41b5-88d5-1716d06da69a)
+
+* **Denoising strength ratio:** Keep default value _0.7_
+* **Prompt:** In the "Prompt" field, type the following: "_Astronaut in a jungle, cold color palette, muted colors, detailed, 8k_"
+* **Prompt Method:** For now, leave it set to "_Normal_".
+
+![image](https://github.com/user-attachments/assets/8087eeea-bad5-4526-b761-442f401958db)
+
+You can put the value "_1077105641_" in the Seed field and uncheck the "Random seed" option to get the same result or leave it checked for random seed.
+
+![image](https://github.com/user-attachments/assets/858409c9-defb-4287-815e-bdd2335164dc)
+
+Click in "**Generate**" button to generate the image!
+
+![image](https://github.com/user-attachments/assets/c51501a0-7575-4ae0-8656-a25151101e43)
+
+The "**Denoising Strength Ratio**" slider lets you fine-tune the balance between your starting image and the AI's creativity.
+
+* **Lower the value (decrease by 0.05):** Your generated image will stay closer to the original astronaut photo.
+* **Raise the value (increase by 0.05):** Unleash the AI's imagination! The image will become more unique and diverge further from the original.
