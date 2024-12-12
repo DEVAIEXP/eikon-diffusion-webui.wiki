@@ -64,3 +64,8 @@ The "**Denoising Strength Ratio**" slider lets you fine-tune the balance between
 
 * **Lower the value (decrease by 0.05):** Your generated image will stay closer to the original astronaut photo.
 * **Raise the value (increase by 0.05):** Unleash the AI's imagination! The image will become more unique and diverge further from the original.
+
+
+|**Strength ratio=0.65**|**Strength ratio=0.7**|**Strength ratio=0.75**|**Strength ratio=0.8**|
+| :-----------: | :-----------: |:-----------: |:-----------: |
+|<img src="https://github.com/user-attachments/assets/4d8472db-5156-42fa-b40a-33abae8bc0c1" width=512/>|<img src="https://github.com/user-attachments/assets/a36bd3a3-1bc2-4d46-934a-d13e28a2e8d8" width=512/>|<img src="https://github.com/user-attachments/assets/7bf6e921-f38d-4f8f-aa76-a6acb66d8d37" width=512/>|<img src="https://github.com/user-attachments/assets/46d3478d-1b53-4c03-abaa-1e0ae2f859f5" width=512/>|
