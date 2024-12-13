@@ -65,9 +65,9 @@ The "**Denoising Strength Ratio**" slider lets you fine-tune the balance between
 * **Lower the value (decrease by 0.05):** Your generated image will stay closer to the original astronaut photo.
 * **Raise the value (increase by 0.05):** Unleash the AI's imagination! The image will become more unique and diverge further from the original.
 
-|**Strength ratio=0.65**|**Strength ratio=0.7**|**Strength ratio=0.75**|**Strength ratio=0.8**|
-| :-----------: | :-----------: |:-----------: |:-----------: |
-|<img src="https://github.com/user-attachments/assets/4d8472db-5156-42fa-b40a-33abae8bc0c1" width=512/>|<img src="https://github.com/user-attachments/assets/a36bd3a3-1bc2-4d46-934a-d13e28a2e8d8" width=512/>|<img src="https://github.com/user-attachments/assets/7bf6e921-f38d-4f8f-aa76-a6acb66d8d37" width=512/>|<img src="https://github.com/user-attachments/assets/46d3478d-1b53-4c03-abaa-1e0ae2f859f5" width=512/>|
+|**Original**|**Strength ratio=0.65**|**Strength ratio=0.7**|**Strength ratio=0.75**|**Strength ratio=0.8**|
+| :-----------: | :-----------: | :-----------: |:-----------: | :-----------: |
+|<img src="https://github.com/user-attachments/assets/f663cc6b-a983-4100-a56d-5d393a8f6c2d" width=512/>|<img src="https://github.com/user-attachments/assets/4d8472db-5156-42fa-b40a-33abae8bc0c1" width=512/>|<img src="https://github.com/user-attachments/assets/a36bd3a3-1bc2-4d46-934a-d13e28a2e8d8" width=512/>|<img src="https://github.com/user-attachments/assets/7bf6e921-f38d-4f8f-aa76-a6acb66d8d37" width=512/>|<img src="https://github.com/user-attachments/assets/46d3478d-1b53-4c03-abaa-1e0ae2f859f5" width=512/>|
 
 # Batch Generation
 
@@ -81,13 +81,13 @@ Do the same steps as you did previously, however, just select one more image fro
 * **Denoising strength ratio:** Keep default value _0.7_
 * Provide **Prompts**, type one prompt per line: 
 >   <p><i>an astronaut riding a horse in mars, detailed, 8k</i></p>
->   <p><i>an astronaut in a jungle, cold color palette, muted colors, detailed, 8k</i></p>
+>   <p><i>Astronaut in a jungle, cold color palette, muted colors, detailed, 8k</i></p>
 * **Prompt Method:** For now, leave it set to "_Normal_".
 
 ![image](https://github.com/user-attachments/assets/4a143ade-a10f-4ce8-a528-27f60cb8067b)
 
-Generate: Click "Generate" and Eikon Diffusion will create all images based on your prompts!
+Generate: Click "**Generate**" and Eikon Diffusion will create all images based on your prompts!
 
-|**Astronaut on Mars**|**Astronaut in the Jungle**|
-| :-----------: | :-----------: |
-|<img src="https://github.com/user-attachments/assets/e75daa10-4114-44a9-bb70-1e4cc153700b" width=512/>|<img src="https://github.com/user-attachments/assets/80a74922-0af5-411f-b13c-52261fa5fe3b" width=512/>|
+|**Original**|**Original**|**Astronaut on Mars**|**Astronaut in the Jungle**|
+| :-----------: | :-----------: | :-----------: | :-----------: |
+|<img src="https://github.com/user-attachments/assets/9f20ee59-1ef6-4971-aac4-89cd6282eb78" width=512/>|<img src="https://github.com/user-attachments/assets/f663cc6b-a983-4100-a56d-5d393a8f6c2d" width=512/>|<img src="https://github.com/user-attachments/assets/e75daa10-4114-44a9-bb70-1e4cc153700b" width=512/>|<img src="https://github.com/user-attachments/assets/0bf3f5e7-8d51-47cf-9788-252469beca03" width=512/>|
